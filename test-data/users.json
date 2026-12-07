@@ -1,0 +1,62 @@
+[
+  {
+    "firstName": "Karthi",
+    "lastName": "Keyan",
+    "email": "karthi_emp1@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Arun",
+    "lastName": "Kumar",
+    "email": "arun_emp2@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Karthi",
+    "lastName": "Keyan",
+    "email": "karthi_emp3@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Arun",
+    "lastName": "Kumar",
+    "email": "arun_emp4@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Karthi",
+    "lastName": "Keyan",
+    "email": "karthi_emp5@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Arun",
+    "lastName": "Kumar",
+    "email": "arun_emp6@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Karthi",
+    "lastName": "Keyan",
+    "email": "karthi_emp7@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Arun",
+    "lastName": "Kumar",
+    "email": "arun_emp8@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Karthi",
+    "lastName": "Keyan",
+    "email": "karthi_emp9@gmail.com",
+    "password": "Password@123"
+  },
+  {
+    "firstName": "Arun",
+    "lastName": "Kumar",
+    "email": "arun_emp10@gmail.com",
+    "password": "Password@123"
+  }
+]
